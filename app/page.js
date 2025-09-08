@@ -208,14 +208,14 @@ export default function HomePage() {
       </div>
 
       {/* Menu Content */}
-      <div className="flex flex-col justify-center min-h-[calc(100vh-120px)] px-8 py-8 bg-white relative z-10">
+      <div className="flex flex-col justify-center min-h-[calc(100vh-120px)] px-8 py-3 bg-white relative z-10">
         {/* Menu Items with Enhanced Stagger */}
         <div className="space-y-2 mb-12">
           {navigation.map((item, index) => (
             <a
               key={item.name}
               href={item.href}
-              className={`block px-6 py-4 text-3xl font-serif font-bold text-gray-800 hover:text-red-600 hover:bg-red-50 hover:scale-105 rounded-xl transition-all duration-300 text-center transform ${
+              className={`block px-6 py-4 text-2xl font-serif font-bold text-gray-800 hover:text-red-600 hover:bg-red-50 hover:scale-105 rounded-xl transition-all duration-300 text-center transform ${
                 isMenuOpen 
                   ? 'translate-y-0 opacity-100 translate-x-0' 
                   : 'translate-y-8 opacity-0 -translate-x-4'
